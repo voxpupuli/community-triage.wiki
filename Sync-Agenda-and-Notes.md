@@ -50,7 +50,18 @@ Search for Vox Pupuli monthly sync on the [Community Office Hours calendar](http
       * When we add subscriptions to the forge, we should expose the number of subscriptions a module has
       * Usage telemetry will show how many people are using the module in production
 * What would be most useful to Forge profiles and logged in user accounts
-* 
+* Quick walkthrough of the Forge user profile page
+    * table of modules used with the version you have installed, latest version, release date, notes, etc.
+    * Long very quick moving conversation about ideas -- I couldn't keep up!
+    * an individual might be involved in multiple org infrastructures so tracking individual module lists isn't helpful. Would be nice to have org profiles too.
+    * Should use Puppetfiles to indicate my own module usage.
+    * This requires the use of a token to track r10k downloads.
+    * **Whatever we do, don't break existing usage!!!**
+
+* Would be nice to encourage authors to follow semver
+    * a checkbox on publish? Nice, but only accounts for manually published modules.
+    * Maybe metadata.json should have a `follows_semver = true` setting.
+    
 
 
 ## November 14, 2023
