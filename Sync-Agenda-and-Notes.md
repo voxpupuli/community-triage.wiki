@@ -26,14 +26,32 @@ Search for Vox Pupuli monthly sync on the [Community Office Hours calendar](http
 * 
 
 ### Notes:
-* 
+* We decided to trial moving the agenda/notes doc to this Wiki space
+  * actionable items will be tracked as tickets
+  * @binford2k will write a simple bookmarklet making it quick to file the tickets
+* **What are some things that people are looking at for the Forge?**
+  * @bastelfreak could not make it it but he has some questions:
+    * there's no concept of orgs, just users. and that creates some problems, is there a plan to introduce orgs
+      * This would make account management a lot easier. People wouldn't have to juggle different accounts and risk losing a shared account when someone left the company.
+      * Not currently on the committed roadmap, but high on the list of possibilities.
+    * I think it's an important metric how often a module is used by others (a reverse dependency tree). This was also discussed in the past. Are there plans to implement this?
+      * This would help people understand the usage patterns of a module and know how trusted it is.
+      * We have the tooling to do it now, so the ask is to expose this on the Forge.
+      * Not currently on the committed roadmap, but high on the list of possibilities.
+    * Quality checks got disabled some time ago. Will they come back and will there be more puppet-lint plugins used to validate the code?
+      * We turned off the display of quality checks because the raw output of puppet-lint is kind of intimidating and misleading to inexperienced users. The Forge still uses them to calculate the quality score, we just don't display them.
+      * This was an intentional regression, but the plan was to improve the output of puppet-lint and the like, then turn back on an improved version.
+      * The second half of this project didn't actually happen due to org changes, including the acquisition.
+  * Module ratings? We tried that in the past, but few people bothered to use it.
+    * Are there ways to make a ranking more useful and get more people consistently rank modules?
+    * If it was available several of the people on the call would use it, but maybe not consistently.
+    * One reason why people don't use it is probably that it's hard to reduce the idea of quality to a star ranking. Often "fit for my purpose" is more important.
+    * Usage is probably more important -- how many people actually choose to use a module.
+      * When we add subscriptions to the forge, we should expose the number of subscriptions a module has
+      * Usage telemetry will show how many people are using the module in production
+* What would be most useful to Forge profiles and logged in user accounts
 * 
 
-Can you make lists?
-
-- [x] #739
-- [ ] https://github.com/octo-org/octo-repo/issues/740
-- [ ] Add delight to the experience when all tasks are complete :tada:
 
 ## November 14, 2023
 
