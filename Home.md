@@ -18,8 +18,6 @@ Search for Vox Pupuli monthly sync on the [Community Office Hours calendar](http
 * Is there a better home for this doc?
     * Github wiki page?
     * I’d like collaborative real time editing, but could live without it
-    * 
-* 
 
 ### Notes:
 * We decided to trial moving the agenda/notes doc to this Wiki space
@@ -45,7 +43,18 @@ Search for Vox Pupuli monthly sync on the [Community Office Hours calendar](http
     * Usage is probably more important -- how many people actually choose to use a module.
       * When we add subscriptions to the forge, we should expose the number of subscriptions a module has
       * Usage telemetry will show how many people are using the module in production
+      * Stars and Followers on Github
+
+* Discussion around dependency management
+    * We discussed the idea of a reverse dependency, essentially how many modules depend on my module. It helps us understand how good my module is
+    * We also discussed how Forge can help us perform dependency resolution - I start with a list of modules and Forge can create a Puppetfile for me with the required modules
+    * Another use case we discussed was that If I have a underlying module which has had a new release and the upstream module is incompatible with the new release, I can look into upgrading the dependent module
+
 * What would be most useful to Forge profiles and logged in user accounts
+    * Ease of access - Forge should be able to help me access certain modules faster
+    * Watch Module - Forge should keep me posted about certain modules
+    * I can subscribe to issues e.g. open issues once closed, let me know so I can upgrade to the recent version
+
 * Quick walkthrough of the Forge user profile page
     * table of modules used with the version you have installed, latest version, release date, notes, etc.
     * Long very quick moving conversation about ideas -- I couldn't keep up!
