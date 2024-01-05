@@ -9,7 +9,7 @@ meeting, check the calendar at puppet.com/community/calendar and add one yoursel
 
 ### Agenda:
 
-* 
+* Talk about https://github.com/puppetlabs/puppetlabs-puppetdb/pull/378
 
 ### Notes:
 * 
