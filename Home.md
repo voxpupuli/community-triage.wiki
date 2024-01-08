@@ -10,6 +10,8 @@ meeting, check the calendar at puppet.com/community/calendar and add one yoursel
 ### Agenda:
 
 * Talk about https://github.com/puppetlabs/puppetlabs-puppetdb/pull/378
+  * Lack of support of recent dependencies blocks other modules, e.g. https://github.com/voxpupuli/puppet-puppetboard/pull/388
+  * Last 6 releases or broken: https://github.com/puppetlabs/puppetlabs-puppetdb/pull/371#issuecomment-1753490437
 * github-changelog-generator now include issues while we did not included them "before" (don't know when that was changed). So now we have to tag issues which have a related PR and bogus issues to make them not appear in the changelog. Was it on purpose or can we switch back to ignoring issues?
 * CI previously run on each change to the master branch, but does not anymore. Was it on purpose or can we switch back to running the tests on the main branch when it is updated?
 
