@@ -8,7 +8,7 @@ meeting, check the calendar at puppet.com/community/calendar and add one yoursel
 
 ### Agenda:
 
-* Update to `puppetlabs/puppetdb` situation.
+* Update to `puppetlabs/puppetdb` situation. [[#6](https://github.com/voxpupuli/community-triage/issues/6)]
 *
 
 ### Notes:
