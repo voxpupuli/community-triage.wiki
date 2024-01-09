@@ -4,6 +4,19 @@ Add items you'd like to discuss here. If there's not a date for the next upcomin
 meeting, check the calendar at puppet.com/community/calendar and add one yourself!
 -->
 
+## February 13, 2024
+
+### Agenda:
+
+* Update to `puppetlabs/puppetdb` situation.
+*
+
+### Notes:
+
+*
+
+
+
 
 ## January 9, 2024
 
@@ -16,7 +29,30 @@ meeting, check the calendar at puppet.com/community/calendar and add one yoursel
 * CI previously run on each change to the master branch, but does not anymore. Was it on purpose or can we switch back to running the tests on the main branch when it is updated?
 
 ### Notes:
-* 
+* Ben provided the history of why Puppet Enterprise Modules were forked and continue to be forked.
+  * Back in 3.x days, we started with the OSS modules, but customers upgraded or installed different versions from the Forge. This often ended up with weird failures and made it difficult to support. The root cause of this is that PE management modules are conflated with customer code and third party dependencies often force the upgrade of something like `puppetlabs/stdlib`.
+  * Jon reminds us that the internal forks allow us to develop new features in private.
+* Ewoud points out that hiding work is the antithesis of the Open Source ethos.
+  * he says that internal work is the opposite of building trust -- it erodes trust in the company and makes him want to look for alternatives.
+* Robert reminds us that open source licenses must be followed and that copying OSS code into proprietary modules likely violates the license.
+* Gavin wants to know -- what does Community want?
+  * the `puppetlabs/puppetdb` module ***must be maintained and current***.
+  * it doesn't matter if it's "supported," but it must be maintained.
+  * would be *nice* if the commercial Puppet Enterprise product used the same modules since it would ensure that both were most reliable and best maintained.
+* Ewould explains the Foreman / Satellite / etc model:
+  * periodically they take upstream projects and harden them for commercial release.
+  * branding is always a challenge
+  * they sometimes end up with temporary internal forks for security or other reasons
+  * but overall everything is OSS first and downstream is just veneer on top
+* Saurabh will will look into the possibility of the Content team maintaining the module.
+  * this would be interesting because CAT currently maintains only Supported modules, so it brings up the question about whether the module would end up supported. This doesn't make sense on its face since it's not used for PE, but we are starting to do OSP service engagements.
+* We talked about clarity about what "supported" means and who maintains what modules.
+  * In context of our modules, "supported" means that a customer with an active support license can file a support ticket.
+  * Just being in the `puppetlabs` namespace doesn't actually mean much.
+  * The Content team maintains some of the Supported modules, but not all. They don't currently maintain anything that's not Supported.
+  * (the best way to identify the team owning a module is the `CODEOWNERS` file)
+  * Modules that are not marked as Supported are "best-effort" at best. Any employee who wants to step up and maintain a module can do the work.
+  * The current work prompting this discussion is marking modules clearly with README preambles indicating what their support levels are.
 
 
 
