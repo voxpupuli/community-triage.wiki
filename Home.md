@@ -39,7 +39,7 @@ meeting, check the calendar at puppet.com/community/calendar and add one yoursel
   * the `puppetlabs/puppetdb` module ***must be maintained and current***.
   * it doesn't matter if it's "supported," but it must be maintained.
   * would be *nice* if the commercial Puppet Enterprise product used the same modules since it would ensure that both were most reliable and best maintained.
-* Ewould explains the Foreman / Satellite / etc model:
+* Ewoud explains the Foreman / Satellite / etc model:
   * periodically they take upstream projects and harden them for commercial release.
   * branding is always a challenge
   * they sometimes end up with temporary internal forks for security or other reasons
