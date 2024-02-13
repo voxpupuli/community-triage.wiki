@@ -12,10 +12,31 @@ meeting, check the calendar at puppet.com/community/calendar and add one yoursel
 * Talk about a process to figure out how/when/whom we sponsor conference trips (by bastelfreak, rwaffen)
 * Elections kickoff
 
+
 ### Notes:
 
-*
-
+* PuppetDB module will be supported, but we don't have the full timeline for it yet.
+    * We are working on a shared ownership model between PuppetDB team and Content team and expect that to be more sustainable.
+    * Content is expert at module maintenance and engineering teams are subject matter experts
+* Tim noted that the shared model is similar to how Vox Pupuli works
+    * discussion about converging maintenance patterns and common workflow
+    * example is modulesync
+    * Gavin D is following up with overlaps and convergence opportunities 
+* Ewoud talked about moving boilerplate (like modulesync) out of the module and into shared tooling gems and workflows.
+    * https://cfp.cfgmgmtcamp.org/2023/talk/DWBWFX/ (@ekohl might add references here)
+* We need a process for handling money, such as conference selection and swag
+    * https://github.com/voxpupuli/plumbing/issues/260
+    * https://wiki.debian.org/Teams/DPL/Reimbursement
+    * We will select one of the new PMC to be in charge of defining an accounting process
+* It's hard to build interest in conference speaking. Nobody has yet requested funding.
+    * along with funding, we should work on messaging
+    * encourage people to participate, even through imposter syndrome
+* Testing ecosystem improvement opportunities
+    * More prescriptive
+    * Converge tooling and workflows
+* PMC elections
+    * we need to promote it more. Each of us should talk to our peers to get word of mouth out there.
+    * @rwaffen will work on a couple blog posts about the specialized roles and experiences we are looking for. @binford2k will help get them published.
 
 
 
