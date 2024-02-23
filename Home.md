@@ -4,6 +4,16 @@ Add items you'd like to discuss here. If there's not a date for the next upcomin
 meeting, check the calendar at puppet.com/community/calendar and add one yourself!
 -->
 
+## March 12, 2024
+
+### Agenda:
+
+* talk a bout plumbing issues and projects (@rwaffen)
+  * https://github.com/voxpupuli/plumbing/issues
+  * https://github.com/voxpupuli/plumbing/projects?type=classic
+
+### Notes:
+
 ## February 13, 2024
 
 ### Agenda:
