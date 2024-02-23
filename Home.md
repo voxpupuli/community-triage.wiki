@@ -8,7 +8,7 @@ meeting, check the calendar at puppet.com/community/calendar and add one yoursel
 
 ### Agenda:
 
-* talk a bout plumbing issues and projects (@rwaffen)
+* talk about plumbing issues and projects (@rwaffen)
   * https://github.com/voxpupuli/plumbing/issues
   * https://github.com/voxpupuli/plumbing/projects?type=classic
 
