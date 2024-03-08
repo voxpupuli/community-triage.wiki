@@ -12,6 +12,10 @@ meeting, check the calendar at puppet.com/community/calendar and add one yoursel
   * https://github.com/voxpupuli/plumbing/issues
   * https://github.com/voxpupuli/plumbing/projects?type=classic
 
+* talk about bolt `features` in inventory.yaml and how to know about this
+  * why is the `service` task behaving differently when setting a feature `puppet-agent`
+  * where are all the bolt devs? 
+
 ### Notes:
 
 ## February 13, 2024
