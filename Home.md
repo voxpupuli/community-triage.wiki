@@ -34,6 +34,20 @@ meeting, check the calendar at puppet.com/community/calendar and add one yoursel
 
 ### Notes:
 
+* @rwaffen will clean up the plumbing issues and create a project. We'll start going through the board with each sync, next month.
+* @binford2k will investigate https://www.puppet.com/docs/bolt/latest/bolt_inventory_reference#features to identify what "features" are.
+* @rwaffen will work on a project & board to replace this wiki.
+* @binford2k will investigate the puppetdb_cli situation
+* PuppetDB v. 8.4.0 release was not published.
+* @binford2k to check with Cas about restarting Bolt office hours
+* Forge content cleanup will go as planned.
+    * Modules without updates in more than four years will be contacted via email.
+    * In six months time, modules without an update (even just metadata, like supported Puppet/OS versions) will be deprecated.
+    * Deprecation only means that it doesn't show up in the UI & search. No content is ever deleted except for legal reasons.
+    * @saurabh will share a list of modules scheduled for deprecation with this group for a human safety check.
+* OSS project features like Bolt plans are sort of the test bed for PE projects. Features won't make it to PE unless there's demonstrable customer value. The best way to ensure that features bubble up is to file tickets or talk to TAMs to make sure that Product knows about the customer demand.
+* @davidsandilands will ping the content team for https://github.com/puppetlabs/puppetlabs-stdlib/pull/1418
+
 ## February 13, 2024
 
 ### Agenda:
