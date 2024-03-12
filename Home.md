@@ -14,7 +14,11 @@ meeting, check the calendar at puppet.com/community/calendar and add one yoursel
 
 * talk about bolt `features` in inventory.yaml and how to know about this
   * why is the `service` task behaving differently when setting a feature `puppet-agent`
-  * where are all the bolt devs? 
+  * where are all the bolt devs?
+
+* talk about PDK and potential changes to tools in the Puppet ecosystem
+  * what keeps PDK from being widely used throughout the community
+  * is there any changes the community would like to see in this or any other tools that are not being used?
 
 ### Notes:
 
