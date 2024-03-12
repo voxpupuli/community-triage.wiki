@@ -47,6 +47,9 @@ meeting, check the calendar at puppet.com/community/calendar and add one yoursel
     * @saurabh will share a list of modules scheduled for deprecation with this group for a human safety check.
 * OSS project features like Bolt plans are sort of the test bed for PE projects. Features won't make it to PE unless there's demonstrable customer value. The best way to ensure that features bubble up is to file tickets or talk to TAMs to make sure that Product knows about the customer demand.
 * @davidsandilands will ping the content team for https://github.com/puppetlabs/puppetlabs-stdlib/pull/1418
+* On the PDK and other tools topic:
+    * Biggest current blocker for adoption of usage of these tools is the use of opt-out analytics, opt-in is the ideal way to move forward.
+    * PDK itself should provide better options for package compatibility, an option was make building from source more accessible.
 
 ## February 13, 2024
 
