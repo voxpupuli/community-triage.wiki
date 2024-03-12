@@ -18,7 +18,19 @@ meeting, check the calendar at puppet.com/community/calendar and add one yoursel
 
 * talk about PDK and potential changes to tools in the Puppet ecosystem
   * what keeps PDK from being widely used throughout the community
+    * default analytics is a blocker
+    * pdk reinvents the wheel for some checks: https://github.com/puppetlabs/pdk/discussions/1328
+    * pdk team isn't able to keep up with their own tooling: https://github.com/puppetlabs/pdk-templates/pull/560
+      * puppetlabs_spec_helper 7 was released in October, pdk-templates still doesn't support it
   * is there any changes the community would like to see in this or any other tools that are not being used?
+
+* puppetdb query: https://www.puppet.com/docs/puppetdb/8/pdb_client_tools.html recommends puppetdb_cli gem. Release 2.0.1 is 5 years old and in Ruby. release 3 is in go. The whole project is archived and references a private successor: https://github.com/puppetlabs/pe-cli
+
+* puppetdb 8.4.0 release is missing: https://www.puppet.com/docs/puppetdb/8/release_notes.html
+
+* where are the bolt office hours?
+
+* Bolt Plans vs PE Plans: Pe lacks multiple features, the development seems to have stalled. Any plans to pick it up?
 
 ### Notes:
 
