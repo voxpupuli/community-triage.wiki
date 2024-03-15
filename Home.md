@@ -1,3 +1,5 @@
+# ⚠️ please use the [project](https://github.com/orgs/voxpupuli/projects/10/views/1) to add talking points
+
 # Monthly sync agenda and notes
 <!--
 Add items you'd like to discuss here. If there's not a date for the next upcoming
