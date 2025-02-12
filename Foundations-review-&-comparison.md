@@ -6,4 +6,6 @@
 
 ### temporary notes and buzzwords
 
-501c3 and 501c6 type of classifications, and classifications for EU. These are needed for tax deduction. 
+- 501c3 and 501c6 type of classifications, and classifications for EU. These are needed for tax deduction.  
+- add SPI and NLnet for donations
+
