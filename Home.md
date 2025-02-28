@@ -3,4 +3,4 @@
 ## Meeting notes
 
 - ⚠️ please use the [project](https://github.com/orgs/voxpupuli/projects/10/views/1) to add talking points
-- [Old meeting notes](Old-Meeting-Notes.md)
+- [Old meeting notes](Old-meeting-notes.md)
