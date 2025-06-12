@@ -5,7 +5,9 @@ possible and building what we're missing.
 
 # Organization
 
-* Slack channel: https://voxpupuli.slack.com/archives/C090T6NPT8F
+* Slack channel:
+    * [#sig-devkit](https://voxpupuli.slack.com/app_redirect?channel=sig-devkit)
+    * synced to the `#voxpupuli-sig-devkit` IRC channel
 
 # Members
 
