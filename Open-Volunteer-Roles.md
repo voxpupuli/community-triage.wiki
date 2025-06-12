@@ -29,6 +29,6 @@ See all of the [[Technical Roles & Leads]] available. If a role is open, then it
 
 # How to Nominate, Volunteer, Apply
 
-We're a pretty low key group. File a [`volunteer role application`](https://github.com/OpenVoxProject/planning/issues/new?template=role-application.yml) ticket and explain a bit about why you or someone else would be perfect for the role. If you'd prefer to do this privately, you may email pmc@voxpupuli.org instead. Then hop into Slack or IRC using the [Connect tab on voxpupuli.org](https://voxpupuli.org/) and talk with people about it. You may be asked questions or have more information requested. Make sure to record anything of interest in the issue itself.
+We're a pretty low key group. File a [`volunteer role application`](https://github.com/voxpupuli/community-triage/issues/new?template=role-application.yml) ticket and explain a bit about why you or someone else would be perfect for the role. If you'd prefer to do this privately, you may email pmc@voxpupuli.org instead. Then hop into Slack or IRC using the [Connect tab on voxpupuli.org](https://voxpupuli.org/) and talk with people about it. You may be asked questions or have more information requested. Make sure to record anything of interest in the issue itself.
 
 The PMC and OpenVox tech steering committee will ultimately make decisions.
