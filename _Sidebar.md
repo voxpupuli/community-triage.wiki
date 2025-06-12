@@ -9,3 +9,4 @@ See the [[SIG process]] if you'd like to run a SIG.
 * [[SIG.Release Engineering]]
 * [[SIG.Infrastructure]]
 * [[SIG.Fundraising]]
+* [[SIG.Container]]
