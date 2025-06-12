@@ -5,9 +5,10 @@
 
 ### Special Interest Groups [SIG]
 See the [[SIG process]] if you'd like to run a SIG.
-* [[SIG.Social Media]]
-* [[SIG.Security Team]]
-* [[SIG.Release Engineering]]
-* [[SIG.Infrastructure]]
-* [[SIG.Fundraising]]
 * [[SIG.Container]]
+* [[SIG.DevKit]]
+* [[SIG.Fundraising]]
+* [[SIG.Infrastructure]]
+* [[SIG.Release Engineering]]
+* [[SIG.Security Team]]
+* [[SIG.Social Media]]
