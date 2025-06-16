@@ -8,6 +8,7 @@
 See the [[SIG process]] if you'd like to run a SIG.
 * [[SIG.Container]]
 * [[SIG.DevKit]]
+* [[SIG.Documentation]]
 * [[SIG.Facter]]
 * [[SIG.Fundraising]]
 * [[SIG.Infrastructure]]
