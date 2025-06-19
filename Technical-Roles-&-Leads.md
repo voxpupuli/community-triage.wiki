@@ -11,9 +11,9 @@ Some roles are not currently filled, and for those we invite you to learn about 
 | [OpenVox Core Framework Lead](#openvox-core-framework-lead) | Maintain core ruby project          |                          | |
 | [OpenVox Server Lead](#openvox-server-lead)                 | Maintain Clojure server project     |                          | |
 | [OpenVox Database Lead](#openvox-database-lead)             | Maintain openvoxdb                  |                          | |
-| [Facter Team Lead](#facter-team-lead)                       | Coordinate the Facter fork          | [Romain Tartière](http://github.com/smortex)        | |
-| [OpenVox SDK Team Lead](#sdk-team-lead)                     | Coordinate the SDK development.     | [Jason Straw](https://github.com/jstraw)            | |
-| [Bolt Team Lead](#bolt-team-lead)                           | Coordinate the Bolt fork            |                          | |
+| Facter Team Lead                                            | Coordinate the Facter fork          | [Romain Tartière](http://github.com/smortex) | [SIG](https://github.com/voxpupuli/community-triage/wiki/SIG.Facter) |
+| OpenVox SDK Team Lead                                       | Coordinate the SDK development.     | [Jason Straw](https://github.com/jstraw)            | |
+| Bolt Team Lead                                              | Coordinate the Bolt fork            |                          | |
 
 
 ***
