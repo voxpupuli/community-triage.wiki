@@ -4,10 +4,10 @@ Some roles are not currently filled, and for those we invite you to learn about 
 
 | Role                                                        | Responsibilities                    | Lead                     | SIG |
 | ----------------------------------------------------------- | ----------------------------------- | ------------------------ | --- |
-| [Social Media Lead](#evangelists-and-social-media)          | Attract contributors to the project |                          | [SIG](https://github.com/OpenVoxProject/planning/wiki/SIG.Social-Media) |
-| [Security Team Lead](#security-team-lead)                   | Oversee security response protocol  |                          | [SIG](https://github.com/OpenVoxProject/planning/wiki/SIG.Security-Team) |
-| [Release Engineering Lead](#release-engineering-lead)       | Manage & operate build pipelines  |                          | [SIG](https://github.com/OpenVoxProject/planning/wiki/SIG.Release-Engineering) |
-| [Infrastructure Team Lead](#infrastructure-team-lead)       | Manage & coordinate infra needs     | [Gene Liverman](https://github.com/genebean) | [SIG](https://github.com/OpenVoxProject/planning/wiki/SIG.Infrastructure) |
+| [Social Media Lead](#evangelists-and-social-media)          | Attract contributors to the project |                          | [SIG](https://github.com/voxpupuli/community-triage/wiki/SIG.Social-Media) |
+| [Security Team Lead](#security-team-lead)                   | Oversee security response protocol  |                          | [SIG](https://github.com/voxpupuli/community-triage/wiki/SIG.Security-Team) |
+| [Release Engineering Lead](#release-engineering-lead)       | Manage & operate build pipelines  |                          | [SIG](https://github.com/voxpupuli/community-triage/wiki/SIG.Release-Engineering) |
+| [Infrastructure Team Lead](#infrastructure-team-lead)       | Manage & coordinate infra needs     | [Gene Liverman](https://github.com/genebean) | [SIG](https://github.com/voxpupuli/community-triage/wiki/SIG.Infrastructure) |
 | [OpenVox Core Framework Lead](#openvox-core-framework-lead) | Maintain core ruby project          |                          | |
 | [OpenVox Server Lead](#openvox-server-lead)                 | Maintain Clojure server project     |                          | |
 | [OpenVox Database Lead](#openvox-database-lead)             | Maintain openvoxdb                  |                          | |
