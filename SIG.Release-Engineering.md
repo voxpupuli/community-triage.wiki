@@ -11,4 +11,6 @@ Release engineering has a lot of moving parts. This page intends to keep track o
 
 # Members
 
+* [@smortex](https://github.com/smortex)
+
 # Resources
