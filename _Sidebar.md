@@ -12,6 +12,8 @@ See the [[SIG process]] if you'd like to run a SIG.
 * [[SIG.Facter]]
 * [[SIG.Fundraising]]
 * [[SIG.Infrastructure]]
+* [[SIG.OpenBolt]]
 * [[SIG.Release Engineering]]
 * [[SIG.Security Team]]
 * [[SIG.Social Media]]
+
