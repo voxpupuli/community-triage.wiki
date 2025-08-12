@@ -45,3 +45,4 @@ We provide a service to the rest of the Vox community by monitoring the [#sig-so
     * [Vox Pupuli LinkedIn company page](https://www.linkedin.com/company/voxpupuli)
 * [/r/Puppet subreddit](https://www.reddit.com/r/Puppet/)
 * [Fediwall mastodon posts](https://short.voxpupu.li/fediwall)
+* [Puppet Users LinkedIn group](https://www.linkedin.com/groups/696467/)
