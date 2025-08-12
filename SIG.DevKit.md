@@ -15,4 +15,6 @@ possible and building what we're missing.
 
 # Resources
 
-- tbd
+- Potential tools to include in the SDK
+    - https://github.com/binford2k/binford2k-itemize
+    - https://github.com/binford2k/puppet-function-updater
