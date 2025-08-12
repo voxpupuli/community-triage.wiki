@@ -18,3 +18,5 @@ possible and building what we're missing.
 - Potential tools to include in the SDK
     - https://github.com/binford2k/binford2k-itemize
     - https://github.com/binford2k/puppet-function-updater
+    - https://github.com/binford2k/denmark
+    - https://github.com/binford2k/r10k-resolve
