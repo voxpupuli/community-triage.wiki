@@ -12,6 +12,7 @@ Deal with the renaming of the fork of bolt to OpenBolt
 
 # Members
 
-* @jessereynolds
+* [Jesse Reynolds](https://github.com/jessereynolds)
+* [Yury Bushmelev](https://github.com/jay7x)
 
 # Resources
