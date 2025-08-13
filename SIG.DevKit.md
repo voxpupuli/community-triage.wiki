@@ -12,6 +12,7 @@ possible and building what we're missing.
 # Members
 
 - [Lumiere](https://github.com/jstraw)
+- [Yury Bushmelev](https://github.com/jay7x)
 
 # Resources
 
