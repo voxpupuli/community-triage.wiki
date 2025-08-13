@@ -9,5 +9,6 @@ Manage product documentation, etc.
 * GitHub repositories:
 
 # Members
+* [Yury Bushmelev](https://github.com/jay7x)
 
 # Resources
