@@ -16,6 +16,9 @@ possible and building what we're missing.
 
 # Resources
 
+- Issues related
+  - [Provide a Vox Pupuli alternative to PDK](https://github.com/OpenVoxProject/planning/issues/68)
+
 - Potential tools to include in the SDK
     - https://github.com/binford2k/binford2k-itemize
     - https://github.com/binford2k/puppet-function-updater
