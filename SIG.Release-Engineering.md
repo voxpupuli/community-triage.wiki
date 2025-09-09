@@ -5,7 +5,7 @@ Release engineering has a lot of moving parts. This page intends to keep track o
 # Organization
 
 * Slack channel:
-    * [#sig-release-engineering](https://voxpupuli.slack.com/app_redirect?channel=sig-release-engineering)
+    * [#sig-release](https://voxpupuli.slack.com/app_redirect?channel=sig-release)
 * Mailing list aliase(s):
 * GitHub repositories:
 
