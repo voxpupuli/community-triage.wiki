@@ -14,6 +14,26 @@ possible and building what we're missing.
 - [Lumiere](https://github.com/jstraw)
 - [Yury Bushmelev](https://github.com/jay7x)
 
+# Requirements
+
+## Functions (minimally required)
+
+1. Create a module directory from a template (default or specified)
+   - Create a class (+unit test)
+   - Create a defined resource (+unit test)
+2. Update the module directory to match the template (default of specified)
+3. Validate the module with validators (all or specified) on all or specified files
+4. Run unit tests (all or specified)
+
+## Key points
+
+* relatively low effort for users to install and use
+* mainly for interactive use, but may be used in a CI/CD pipeline also
+* based on existing tools in the Puppet/OpenVox ecosystem
+* integrates well with VoxPupuli other tools
+* dependencies should be easy manageable
+* keep in mind strict and airgapped environments
+
 # Resources
 
 - Issues related
