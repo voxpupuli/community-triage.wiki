@@ -24,6 +24,7 @@ possible and building what we're missing.
 2. Update the module directory to match the template (default of specified)
 3. Validate the module with validators (all or specified) on all or specified files
 4. Run unit tests (all or specified)
+5. Manage versions of Puppet/Ruby/etc so that tools can be run on different versions of OpenVox without a complete reinstall cycle.
 
 ## Key points
 
@@ -44,3 +45,14 @@ possible and building what we're missing.
     - https://github.com/binford2k/puppet-function-updater
     - https://github.com/binford2k/denmark
     - https://github.com/binford2k/r10k-resolve
+    - https://github.com/nwops/retrospec
+    - https://github.com/nwops/puppet-retrospec
+    - https://github.com/puppetlabs-toy-chest/pct
+    - plugin(s) for version managers
+        - https://mise.jdx.dev
+        - https://asdf-vm.com
+    - plugin(s) for templating systems
+        - https://www.cookiecutter.io/
+        - https://github.com/copier-org/copier
+
+
