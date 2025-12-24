@@ -7,6 +7,7 @@ Manage product documentation, etc.
 * Slack channel: [#sig-documentation](https://voxpupuli.slack.com/app_redirect?channel=sig-documentation)
 * Mailing list aliase(s):
 * GitHub repositories:
+  * <https://github.com/OpenVoxProject/openvox-docs>
 
 # Members
 * [Yury Bushmelev](https://github.com/jay7x)
