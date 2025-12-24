@@ -16,9 +16,9 @@ Manage product documentation, etc.
 
 # Components to document
 
-* openvox-agent (ex-puppet-agent)
-* openvoxdb (ex-puppetdb)
-* openvoxserver (ex-puppetserver)
-* hiera
-* openfact (ex-facter)
-* openbolt (ex-puppet-bolt)
+* [openvox](https://github.com/OpenVoxProject/openvox) (aka openvox-agent, ex-puppet-agent)
+* [openvoxdb](https://github.com/OpenVoxProject/openvoxdb) (ex-puppetdb)
+* [openvoxserver](https://github.com/OpenVoxProject/openvox-server) (ex-puppetserver)
+* [hiera](https://github.com/OpenVoxProject/hiera)
+* [openfact](https://github.com/OpenVoxProject/openfact) (ex-facter)
+* [openbolt](https://github.com/OpenVoxProject/openbolt) (ex-puppet-bolt)
