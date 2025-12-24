@@ -21,3 +21,4 @@ Manage product documentation, etc.
 * openvoxserver (ex-puppetserver)
 * hiera
 * openfact (ex-facter)
+* openbolt (ex-puppet-bolt)
