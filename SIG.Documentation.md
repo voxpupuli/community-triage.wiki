@@ -13,3 +13,11 @@ Manage product documentation, etc.
 * [Yury Bushmelev](https://github.com/jay7x)
 
 # Resources
+
+# Components to document
+
+* openvox-agent (ex-puppet-agent)
+* openvoxdb (ex-puppetdb)
+* openvoxserver (ex-puppetserver)
+* hiera
+* openfact (ex-facter)
