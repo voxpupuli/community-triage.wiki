@@ -14,6 +14,8 @@ Manage product documentation, etc.
 
 # Resources
 
+* How do we store docs discussion: https://github.com/voxpupuli/community-triage/issues/74
+
 # Components to document
 
 * [openvox](https://github.com/OpenVoxProject/openvox) (aka openvox-agent, ex-puppet-agent)
