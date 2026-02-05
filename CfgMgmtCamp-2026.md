@@ -38,7 +38,7 @@ See these guides for how the licenses are compatible:
 # De-JVM the server
 The PuppetServer is a turducken of technologies. It runs in the JVM, with services implemented in Clojure and the actual Puppet compiler wrapped via jruby. This is wildly inefficient because each boundary introduces redundant copies of objects in memory and we regularly run into incompatible code because of jruby. Worse, we have very few people in the community with either Java or Clojure expertise. We've decided to do an experimental implementation of the OpenVox Server in pure Ruby, without the JVM or Clojure. This will require either a rewritten CA implementation or some glue to integrate an off-the-shelf CA option like SmallStep.
 
-As PuppetDB was originated in Clojure, the cost to do the same would be prohibitive. As such, we have no current plans to rewrite OpenVoxDB.
+As PuppetDB was originated in Clojure, the cost to do the same would be prohibitive. For this reason, we have no current plans to rewrite OpenVoxDB.
 
 ## Miscellaneous
 We've had long-standing conversations about moving away from Slack. A few members of the Matrix governing board are interested in helping us get a Matrix server stood up and a bridge connected to Slack and IRC. We don't have a timeline for this project, but keep your eyes open for information.
