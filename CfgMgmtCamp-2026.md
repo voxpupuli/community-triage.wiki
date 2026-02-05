@@ -8,6 +8,7 @@ This year we were lucky enough to stream about 3/4 of the Vox Pupuli Community D
 ## PMC Elections
 With the growth of the OpenVox project, Vox Pupuli leadership is becoming more and more important. The PMC (project management committee) is a group of people who are democratically elected to make many decisions on the behalf of the community. This includes everything from managing swag to facilitating conversations about platform support to organizing conference participation such as this. Each year at CfgMgmtCamp, we kick off annual elections. Watch this mailing list for information about the current election process.
 
+## Research study
 You may or may not know, but we have an ongoing research study about Vox Pupuli. Sol presented some of its findings and some ways you can get involved. [sol to fill in more here]
 
 
