@@ -15,7 +15,7 @@ You may or may not know, but we have an ongoing research study about Vox Pupuli.
 ## OpenVox 9
 One of the biggest topics we covered was roadmapping for OpenVox 9. We have a lot of plans and big ideas, but ultimately we decided a few things:
 * We have several platform components coming up on EOL very soon and we don't have much time to get a major release out to support them.
-* Version numbers are cheap and we don't necessarily need to keep in-line with PuppetCore releases. It's ok to do major releases closer together.
+* We don't necessarily need to keep in-line with PuppetCore releases. We can release at our own pace, even if that means major releases are closer together than they have been in the past.
 * Deprecating features but not actually removing them is disingenuous and unfair to users.
 
 We decided that the OpenVox 9 release was going to consist of platform component updates and the removal of some years-since deprecated features and then immediately start work on roadmapping to feature updates in OpenVox 10.
