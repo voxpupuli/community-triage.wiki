@@ -28,7 +28,7 @@ We've decided that it's time to start forking and adopting `puppetlabs-*` module
 
 
 ## Project licensing
-The Apache license is very business friendly and allows for source sequestering. We decided that it was no longer appropriate for the Vox Pupuli community and will be relicensing to GPLv3. We still have some work to do, such as which specific GPL license is appropriate for the server/network components and such so anyone with license expertise is invited to share their knowledge with the PMC.
+The Apache license is very business friendly and allows for source sequestering. We decided that it was no longer appropriate for the Vox Pupuli community and will be relicensing to GPLv3. We still have some work to do, such as identifying which specific GPL license is appropriate for the server/network components and such so anyone with license expertise is invited to share their knowledge with the PMC.
 
 See these guides for how the licenses are compatible:
 - https://www.apache.org/licenses/GPL-compatibility.html
@@ -41,6 +41,6 @@ The PuppetServer is a turducken of technologies. It runs in the JVM, with servic
 As PuppetDB was originated in Clojure, the cost to do the same would be prohibitive. For this reason, we have no current plans to rewrite OpenVoxDB.
 
 ## Miscellaneous
-We've had long-standing conversations about moving away from Slack. A few members of the Matrix governing board are interested in helping us get a Matrix server stood up and a bridge connected to Slack and IRC. We don't have a timeline for this project, but keep your eyes open for information.
+We've had long-standing conversations about moving away from Slack. A few members of the Matrix governing board are interested in helping us get a Matrix server stood up and a bridge connected to Slack and IRC to help people migrate. We don't have a timeline for this project, but keep your eyes open for information.
 
-People swarmed both the Betadots and the Overlook InfraTech tables with interest and curiosity. We were focal points for a lot of really good conversations. If your company is on the edge of deciding whether to sponsor the event, we'd love to have your table next to ours.
+People swarmed both the Betadots and the Overlook InfraTech tables with interest and curiosity. We were focal points for a lot of really good conversations. If your company is on the edge of deciding whether to sponsor the event, we'd love to have your table next to ours next year.
