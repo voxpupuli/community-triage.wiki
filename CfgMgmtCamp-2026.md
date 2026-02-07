@@ -50,6 +50,6 @@ As PuppetDB was originated in Clojure, the cost to do the same would be prohibit
 ## Miscellaneous
 We've had long-standing conversations about moving away from Slack. A few members of the Matrix governing board are interested in helping us get a Matrix server stood up and a bridge connected to Slack and IRC to help people migrate. We don't have a timeline for this project, but keep your eyes open for information.
 
-There was another conversation about running a swag store. See https://github.com/voxpupuli/plumbing/issues/262 for existing conversation. Essentially, we are at the point where we all agree this is a good thing to do and just need someone with time to set up and run the store. Could that be you?
+There was another conversation about opening a swag store. See [plumbing#262](https://github.com/voxpupuli/plumbing/issues/262) for existing conversation. Essentially, we are at the point where we all agree this is a good thing to do and just need someone with time to set up and run the store. Could that be you?
 
 People swarmed both the Betadots and the Overlook InfraTech tables with interest and curiosity. We were focal points for a lot of really good conversations. If your company is on the edge of deciding whether to sponsor the event, we'd love to have your table next to ours next year.
