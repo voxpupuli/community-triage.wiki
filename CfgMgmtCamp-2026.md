@@ -9,7 +9,14 @@ This year we were lucky enough to stream about 3/4 of the Vox Pupuli Community D
 With the growth of the OpenVox project, Vox Pupuli leadership is becoming more and more important. The PMC (project management committee) is a group of people who are democratically elected to make many decisions on the behalf of the community. This includes everything from managing swag to facilitating conversations about platform support to organizing conference participation such as this. Each year at CfgMgmtCamp, we kick off annual elections. Watch this mailing list for information about the current election process.
 
 ## Research study
-You may or may not know, but we have an ongoing research study about Vox Pupuli. Sol presented some of its findings and some ways you can get involved. [sol to fill in more here]
+You may or may not know, but we have an ongoing research study about Vox Pupuli. Sol introduced the topic of their project: _ignorance in open source communities_. They focus on unknowns, secrets, denials, and suppression of knowledge, among other types of non-knowledge. They [presented a few examples](https://cloud.hs-harz.de/s/93WH4FaxtRe3nnK) of this in both the software industry in general and specifically corresponding to Vox Pupuli.
+
+They very much hope you can help with this research, and offer several ways:
+- You can fill out the questions posted in an [encrypted and anonymous pad](https://cryptpad.disroot.org/pad/#/2/pad/edit/KfqlZvQXXasLoH4k0Kft5a92/) (until 20 February)
+- you can be interviewed
+- and for those living in Germany or nearby countries, they would love to accompany you for a day at work to learn about your routines, working styles, tools in use, among other things.
+
+You can contact them in Slack as `@Sol Martinez Demarco`, Mastodon as `@solmd@tech.lgbt` or via email at [smartinezdemarco@hs-harz.de](mailto:smartinezdemarco@hs-harz.de).
 
 
 ## OpenVox 9
@@ -28,7 +35,7 @@ We've decided that it's time to start forking and adopting `puppetlabs-*` module
 
 
 ## Project licensing
-The Apache license is very business friendly and allows for source sequestering. We decided that it was no longer appropriate for the Vox Pupuli community and will be relicensing to GPLv3. We still have some work to do, such as identifying which specific GPL license is appropriate for the server/network components and such so anyone with license expertise is invited to share their knowledge with the PMC.
+The Apache license is very business friendly and allows for source sequestering. We decided that it was no longer appropriate for the Vox Pupuli community and will be relicensing to GPL. We still have some work to do, such as identifying which specific GPL license is appropriate for each component and such so anyone with license expertise is invited to share their knowledge with the PMC.
 
 See these guides for how the licenses are compatible:
 - https://www.apache.org/licenses/GPL-compatibility.html
@@ -42,5 +49,7 @@ As PuppetDB was originated in Clojure, the cost to do the same would be prohibit
 
 ## Miscellaneous
 We've had long-standing conversations about moving away from Slack. A few members of the Matrix governing board are interested in helping us get a Matrix server stood up and a bridge connected to Slack and IRC to help people migrate. We don't have a timeline for this project, but keep your eyes open for information.
+
+There was another conversation about running a swag store. See https://github.com/voxpupuli/plumbing/issues/262 for existing conversation. Essentially, we are at the point where we all agree this is a good thing to do and just need someone with time to set up and run the store. Could that be you?
 
 People swarmed both the Betadots and the Overlook InfraTech tables with interest and curiosity. We were focal points for a lot of really good conversations. If your company is on the edge of deciding whether to sponsor the event, we'd love to have your table next to ours next year.
