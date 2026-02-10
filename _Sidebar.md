@@ -17,5 +17,5 @@ See the [[SIG process]] if you'd like to run a SIG.
 * [[SIG.Security Team]]
 * [[SIG.Social Media]]
 
-### Config Management Camp recaps
+### Conference recaps
 * [[CfgMgmtCamp-2026]]
