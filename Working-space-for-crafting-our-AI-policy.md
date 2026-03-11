@@ -3,5 +3,5 @@ It is time for an AI policy. AI is coming for us whether we are ready or not, so
 | 🔔 This page is intended to be freely edited to iteratively refine the policy, and your help and insights are requested. Please give credit where due. If you copy language from another project's policy then note it as such.  |
 |---|
 
-- [NickB] All AI-generated code must be carefully reviewed and understood by the committer before opening a PR. Responsibility for taking the first pass at reviewing AI-generated code must not lie with the PR reviewer.
-- [NickB] You are responsible for all AI-generated code included in your commits.
+- [@nmburgan] All AI-generated code must be carefully reviewed and understood by the committer before opening a PR. Responsibility for taking the first pass at reviewing AI-generated code must not lie with the PR reviewer.
+- [@nmburgan] You are responsible for all AI-generated code included in your commits.
