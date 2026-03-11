@@ -50,8 +50,8 @@ The use of AI tools for code contributions is allowed under strict guidelines.
 This policy is in immediate effect.
 
 
-Inspiration borrowed from:
-- https://docs.fedoraproject.org/en-US/council/policy/ai-contribution-policy/
-- https://kernel.org/doc/html//next/process/coding-assistants.html
-- https://openinfra.org/legal/ai-policy
-- https://github.com/PowerDNS/pdns/pull/15613
+> Inspiration borrowed from:
+> - https://docs.fedoraproject.org/en-US/council/policy/ai-contribution-policy/
+> - https://kernel.org/doc/html//next/process/coding-assistants.html
+> - https://openinfra.org/legal/ai-policy
+> - https://github.com/PowerDNS/pdns/pull/15613
