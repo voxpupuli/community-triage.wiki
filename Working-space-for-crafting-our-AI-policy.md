@@ -8,5 +8,6 @@ It is time for an AI policy. AI is coming for us whether we are ready or not, so
 - [@binford2k] as much as many of us dislike and don't want to use AI, we cannot prohibit it, or people will just lie by omission and contribute it anyway
 - [@binford2k] All commits augmented with AI ***must*** have annotations describing AI usage. Some examples:
     - Co-authored-by: Claude <noreply@anthropic.com> (preferred)
+    - Assisted-by: AGENT_NAME:MODEL_VERSION [TOOL1] [TOOL2]
     - Assisted-by: Grok AI
     - Generated-by: chatgpt-4o
