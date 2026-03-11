@@ -17,8 +17,8 @@ Vox Pupuli and OpenVox AI Usage Policy
 
 Last update: 1st April, 2026
 
-This document tries to summarize the AI Usage Policy within the OpenVox Project, and the rationale behind it.
-AI is a tool which, if used correctly, can benefit users and developers a lot.
+This document tries to summarize the AI Usage Policy within Vox Pupuli and the OpenVox Project, and some of the rationale behind it.
+AI is a tool which, if used correctly, can benefit users and developers significantly.
 However, just like any other tool it may be misused and may land us on https://aidarwinawards.org/.
 
 The current policy is as follows:
@@ -38,13 +38,13 @@ The use of AI tools for code contributions is allowed under strict guidelines.
     - `Generated-by: chatgpt-4o`
     - `Assisted-by: AGENT_NAME:MODEL_VERSION [TOOL1] [TOOL2]`
     - `Assisted-by: Grok AI`
-  - For non-git tracked contributions, the disclosure should be made in a reasonable place, such as the footer of a document.
+  - For non git-tracked contributions, the disclosure should be made in a reasonable place, such as the footer of a document.
+
 - **Licensing and Legal**: All contributions must comply with the project's own licensing requirements. In general, this means Apache 2 or GPL, but individual projects may have different licenses and you should be aware of them.
   - If your AI tool of choice has an open source license compliant mode, then ***please use it***.
   - Prefer using AI tools with open source license compliant modes when possible.
 
-| 🔔 Ethics addendum: while this is not something we can police, please be aware of the environmental and ethical costs of AI usages and default to using your human brain as much as possible. If you don't need AI to answer a question or generate content, then *please don't.* |
-|---|
+- **Ethics**: While this is not something we can police, please be aware of the environmental and ethical costs of AI usages and default to using your human brain as much as possible. If you don't need AI to answer a question or generate content, then *please don't.*
 
 
 This policy is in immediate effect.
