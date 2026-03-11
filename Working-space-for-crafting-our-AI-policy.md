@@ -5,3 +5,8 @@ It is time for an AI policy. AI is coming for us whether we are ready or not, so
 
 - [@nmburgan] All AI-generated code must be carefully reviewed and understood by the committer before opening a PR. Responsibility for taking the first pass at reviewing AI-generated code must not lie with the PR reviewer.
 - [@nmburgan] You are responsible for all AI-generated code included in your commits.
+- [@binford2k] as much as many of us dislike and don't want to use AI, we cannot prohibit it, or people will just lie by omission and contribute it anyway
+- [@binford2k] All commits augmented with AI ***must*** have annotations describing AI usage. Some examples:
+    - Co-authored-by: Claude <noreply@anthropic.com> (preferred)
+    - Assisted-by: Grok AI
+    - Generated-by: chatgpt-4o
