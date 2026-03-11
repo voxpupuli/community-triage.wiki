@@ -44,7 +44,7 @@ The use of AI tools for code contributions is allowed under strict guidelines.
   - If your AI tool of choice has an open source license compliant mode, then ***please use it***.
   - Prefer using AI tools with open source license compliant modes when possible.
 
-- **Ethics**: While this is not something we can police, please be aware of the environmental and ethical costs of AI usages and default to using your human brain as much as possible. If you don't need AI to answer a question or generate content, then *please don't.*
+- **Ethics**: While this is not something we can police, please be aware of the environmental and ethical costs of AI usage and default to using your human brain as much as possible. If you don't need AI to answer a question or generate content, then *please don't.*
 
 
 This policy is in immediate effect.
