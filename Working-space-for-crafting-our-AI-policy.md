@@ -44,6 +44,9 @@ The use of AI tools for code contributions is allowed under strict guidelines.
   - If your AI tool of choice has an open source license compliant mode, then ***please use it***.
   - Prefer using AI tools with open source license compliant modes when possible.
 
+- **Prefer collaboration over reinventing**: AI tools make it shockingly easy to just create something net-new by simply asking for it. Unfortunately, this taken to the extreme leads to a sprawling ecosystem in which we don't have any tools that work well, but we do have five mediocre tools for every need, each subtly different and each broken in slightly different ways. Unless there is a pressing need for a different approach, then we should prefer to use our new AI prompt skills to collaborate on existing projects rather than inventing new wheels.
+
+
 - **Ethics**: While this is not something we can police, please be aware of the environmental and ethical costs of AI usage and default to using your human brain as much as possible. If you don't need AI to answer a question or generate content, then *please don't.*
 
 
