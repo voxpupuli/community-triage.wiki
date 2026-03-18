@@ -16,21 +16,25 @@ There is great content and conversation on [community-triage#92](https://github.
 ### AGPL
 - Source: https://www.gnu.org/licenses/agpl-3.0.en.html
 - Summary: A license designed for network applications
+- Compatibility: ??
 - Impact: ??
 
 ### GPL 2
 - Source: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
-- Summary: Strong copyleft license.
-- Impact: Cannot be combined with Apache2 licensed code[0], probably we cannot use it.
-
-### LGPL 3
-- Source: https://www.gnu.org/licenses/lgpl-3.0.html
-- Summary: ??
-- Impact: ??
+- Summary: Strong copyleft license - any modified version of the work licensed under GPL and work derivated from it must be licensed under GPLv3 and provide source code. Superseded by GPL v3.
+- Compatibility: Cannot be combined with Apache2 licensed code.[0]
+- Impact: Probably we cannot use it.
 
 ### GPL 3
 - Source: https://www.gnu.org/licenses/quick-guide-gplv3.html
-- Summary: Lists Apache-2 as compatible, I'm not sure about MIT
+- Summary: Strong copyleft license - any modified version of the work licensed under GPL and work derivated from it must be licensed under GPLv3 and provide source code.
+- Compatibility: Lists Apache-2 as compatible, I'm not sure about MIT
+- Impact: ??
+
+### LGPL 3
+- Source: https://www.gnu.org/licenses/lgpl-3.0.html
+- Summary: Weak copyleft license - modified versions of the work licensed under LGPL must be released under LGPL and provide source code, while derivative works that interact with it through interfaces provided by the licensed work have no obligations to do so.
+- Compatibility: ??
 - Impact: ??
 
 ## Caveats
