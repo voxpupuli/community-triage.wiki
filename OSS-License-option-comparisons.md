@@ -15,7 +15,7 @@ There is great content and conversation on [community-triage#92](https://github.
 
 ### AGPL
 - Source: https://www.gnu.org/licenses/agpl-3.0.en.html
-- Summary: A license designed for network applications
+- Summary: "A modified version of the ordinary GNU GPL version 3. It has one added requirement: if you run a modified program on a server and let other users communicate with it there, your server must also allow them to download the source code corresponding to the modified version running there." [4]
 - Compatibility: ??
 - Impact: ??
 
@@ -23,7 +23,7 @@ There is great content and conversation on [community-triage#92](https://github.
 - Source: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 - Summary: Strong copyleft license - any modified version of the work licensed under GPL and work derivated from it must be licensed under GPLv3 and provide source code. Superseded by GPL v3.
 - Compatibility: Cannot be combined with Apache2 licensed code.[0]
-- Impact: Probably we cannot use it.
+- Impact: Probably we cannot use it due to Apache incompatibility.
 
 ### GPL 3
 - Source: https://www.gnu.org/licenses/quick-guide-gplv3.html
