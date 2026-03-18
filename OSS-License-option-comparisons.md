@@ -41,19 +41,22 @@ There is great content and conversation on [community-triage#92](https://github.
 
 Licenses actually in use (by both Perforce and Voxpupuli) vs proposed licenses (license-only/license+later-versions)
 
-| Current/New     | AGPL3/AGPL3+  | GPL2/GPL2+    | GPL3/GPL3+    | LGPL3/LGPLG3+ |
-| --------------- | ------------- | ------------- | ------------- | ------------- |
-| AGPL-3.0 (only) | -/❔          |               |               |               |
-| Apache-2.0      |               | 🚫/🚫 [0]     | ✅/✅ [0]     |               |
-| BSD-3-Clause    |               |               |               |               |
-| GPL-2.0 (only)  |               | -/🚫 [1]      | 🚫/🚫 [1]     |               |
-| GPL-2.0+        |               | -/-           | ✅/✅ [1]     |               |
-| GPL-3.0 (only)  |               | 🚫/🚫 [1]     | -/❔          |               |
-| GPL-3.0+        |               | 🚫/🚫 [1]     | -/-           |               |
-| MIT             |               |               |               |               |
-| MPL 2.0         |               |               |               |               |
+| Current/New      | AGPL3/AGPL3+  | GPL2/GPL2+    | GPL3/GPL3+    | LGPL3/LGPLG3+ |
+| ---------------  | ------------- | ------------- | ------------- | ------------- |
+| AGPL-3.0 (only)  | -/❔          | 🚫/🚫 [13     | ⚠️/⚠️ [13]    |               |
+| Apache-2.0       |               | 🚫/🚫 [0]     | ✅/✅ [0]     |               |
+| BSD-3-Clause     |               |               | ✅/✅ [13]    |               |
+| GPL-2.0 (only)   |               | -/🚫 [1]      | 🚫/🚫 [1]     |               |
+| GPL-2.0+         |               | -/-           | ✅/✅ [1]     |               |
+| GPL-3.0 (only)   |               | 🚫/🚫 [1]     | -/❔          |               |
+| GPL-3.0+         |               | 🚫/🚫 [1]     | -/-           |               |
+| MIT (alias Expat)|               |               | ✅/✅ [13]    |               |
+| MPL 2.0          |               |               | ⚠️/⚠️ [13]    |               |
 
+Warnings:
 
+- AGPL-3.0 (only) to GPL3/GPL3+ - _(...) you are allowed to combine separate modules or source files released under both of those licenses in a single project, which will provide many programmers with all the permission they need to make the programs they want. See section 13 of both licenses for details._ [13]
+- MPL to GPL3/GPL3+ - _(...) the files that were originally under the MPL will be dual licensed under the MPL and the GNU license(s)_ [13]
 
 ## Caveats
 
@@ -74,3 +77,4 @@ Licenses actually in use (by both Perforce and Voxpupuli) vs proposed licenses (
 - [10] [Open Source Software Licenses 101: GPL v3 - Fossa](https://fossa.com/blog/open-source-software-licenses-101-gpl-v3/)
 - [11] [Open Source Software Licenses 101: The LGPL License - Fossa](https://fossa.com/blog/open-source-software-licenses-101-lgpl-license/)
 - [12] [Why you shouldn't use the Lesser GPL for your next library - GNU.org](https://www.gnu.org/licenses/why-not-lgpl.html)
+- [13] [Various Licenses and Comments about Them - GNU.org](https://www.gnu.org/licenses/license-list.html)
