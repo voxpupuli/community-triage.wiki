@@ -45,13 +45,13 @@ Licenses actually in use (by both Perforce and Voxpupuli) vs proposed licenses (
 | ---------------  | ------------- | ------------- | ------------- | ------------- |
 | AGPL-3.0 (only)  | ➖/❔         | 🚫/🚫 [13]    | ⚠️/⚠️ [13]    | ❔/❔         |
 | Apache-2.0       | ❔/❔         | 🚫/🚫 [0]     | ✅/✅ [0]     | ❔/❔         |
-| BSD-3-Clause     | ❔/❔         | ❔/❔         | ✅/✅ [13]    | ❔/❔         |
+| BSD-3-Clause     | ❔/❔         | ✅/✅ [14]    | ✅/✅ [13]    | ❔/❔         |
 | GPL-2.0 (only)   | ❔/❔         | ➖/🚫 [1]     | 🚫/🚫 [1]     | ❔/❔         |
 | GPL-2.0+         | ❔/❔         | ➖/➖         | ✅/✅ [1]     | ❔/❔         |
 | GPL-3.0 (only)   | ❔/❔         | 🚫/🚫 [1]     | ➖/❔         | ❔/❔         |
 | GPL-3.0+         | ❔/❔         | 🚫/🚫 [1]     | ➖/➖         | ❔/❔         |
-| MIT (alias Expat)| ❔/❔         | ❔/❔         | ✅/✅ [13]    | ❔/❔         |
-| MPL 2.0          | ❔/❔         | ❔/❔         | ⚠️/⚠️ [13]    | ❔/❔         |
+| MIT (alias Expat)| ❔/❔         | ✅/✅ [14]    | ✅/✅ [13]    | ❔/❔         |
+| MPL 2.0          | ❔/❔         | 🚫/🚫 [14]    | ⚠️/⚠️ [13]    | ❔/❔         |
 
 Warnings:
 
@@ -78,3 +78,4 @@ Warnings:
 - [11] [Open Source Software Licenses 101: The LGPL License - Fossa](https://fossa.com/blog/open-source-software-licenses-101-lgpl-license/)
 - [12] [Why you shouldn't use the Lesser GPL for your next library - GNU.org](https://www.gnu.org/licenses/why-not-lgpl.html)
 - [13] [Various Licenses and Comments about Them - GNU.org](https://www.gnu.org/licenses/license-list.html)
+- [14] [Various Licenses and Comments about Them (Archived 2006, before GPLv3)](https://web.archive.org/web/20061130161210/https://www.gnu.org/licenses/license-list.html)
