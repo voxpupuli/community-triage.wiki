@@ -13,7 +13,7 @@ There is great content and conversation on [community-triage#92](https://github.
 
 ## Licenses
 
-### AGPL
+### AGPL 3
 - Source: https://www.gnu.org/licenses/agpl-3.0.en.html
 - Summary: "A modified version of the ordinary GNU GPL version 3. It has one added requirement: if you run a modified program on a server and let other users communicate with it there, your server must also allow them to download the source code corresponding to the modified version running there." [4]
 - Compatibility: ??
@@ -36,6 +36,24 @@ There is great content and conversation on [community-triage#92](https://github.
 - Summary: Weak copyleft license - modified versions of the work licensed under LGPL must be released under LGPL and provide source code, while derivative works that interact with it through interfaces provided by the licensed work have no obligations to do so.
 - Compatibility: ??
 - Impact: ??
+
+### Compatibility Table
+
+Licenses actually in use (by both Perforce and Voxpupuli) vs proposed licenses (license-only/license+later-versions)
+
+| Current/New     | AGPL3/AGPL3+  | GPL2/GPL2+    | GPL3/GPL3+    | LGPL3/LGPLG3+ |
+| --------------- | ------------- | ------------- | ------------- | ------------- |
+| AGPL-3.0 (only) |               |               |               |               |
+| Apache-2.0      |               | 🚫/🚫 [0]     | ✅/✅ [0]     |               |
+| BSD-3-Clause    |               |               |               |               |
+| GPL-2.0 (only)  |               |               |               |               |
+| GPL-2.0+        |               |               |               |               |
+| GPL-3.0 (only)  |               |               |               |               |
+| GPL-3.0+        |               |               |               |               |
+| MIT             |               |               |               |               |
+| MPL 2.0         |               |               |               |               |
+
+
 
 ## Caveats
 
