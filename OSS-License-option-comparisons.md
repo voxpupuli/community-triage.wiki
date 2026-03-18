@@ -4,7 +4,7 @@ In the Vox sync on March 10, a few people volunteered to facilitate this group:
 - [Francesco Di Nucci <@ d1nuc0m>](https://github.com/orgs/voxpupuli/people/d1nuc0m)
 - [Giacomo Tenaglia <@giacomd>](https://github.com/giacomd)
 
-If you're interested in participating, please ☝️ add your name and join the `#sig-licensing` Slack channel. (IRC bridge forthcoming.)
+If you're interested in participating, please ☝️ add your name and join the `#sig-licensing` Slack channel or `#voxpupuli-sig-licensing` on [Libera.Chat](https://libera.chat/) IRC channel. There is a bridge connecting both.
 
 There is great content and conversation on [community-triage#92](https://github.com/voxpupuli/community-triage/issues/92), and what's needed on this page is distilling that conversation and resolving as many open questions as we can.
 
