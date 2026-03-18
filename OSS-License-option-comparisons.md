@@ -43,13 +43,13 @@ Licenses actually in use (by both Perforce and Voxpupuli) vs proposed licenses (
 
 | Current/New     | AGPL3/AGPL3+  | GPL2/GPL2+    | GPL3/GPL3+    | LGPL3/LGPLG3+ |
 | --------------- | ------------- | ------------- | ------------- | ------------- |
-| AGPL-3.0 (only) |               |               |               |               |
+| AGPL-3.0 (only) | -/❔          |               |               |               |
 | Apache-2.0      |               | 🚫/🚫 [0]     | ✅/✅ [0]     |               |
 | BSD-3-Clause    |               |               |               |               |
-| GPL-2.0 (only)  |               |               |               |               |
-| GPL-2.0+        |               |               |               |               |
-| GPL-3.0 (only)  |               |               |               |               |
-| GPL-3.0+        |               |               |               |               |
+| GPL-2.0 (only)  |               | -/❔          |               |               |
+| GPL-2.0+        |               | -/-           |               |               |
+| GPL-3.0 (only)  |               |               | -/❔          |               |
+| GPL-3.0+        |               |               | -/-           |               |
 | MIT             |               |               |               |               |
 | MPL 2.0         |               |               |               |               |
 
