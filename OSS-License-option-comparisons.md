@@ -11,23 +11,44 @@ There is great content and conversation on [community-triage#92](https://github.
 | 🔔 Note: this page is intended to be freely edited to reduce the conversation to decision making points. |
 |---|
 
-## AGPL
+## Licenses
+
+### AGPL
 - Source: https://www.gnu.org/licenses/agpl-3.0.en.html
 - Summary: A license designed for network applications
 - Impact: ??
 
-## GPL 2
+### GPL 2
 - Source: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
-- Summary: Cannot be combined with Apache2/MIT licensed code, so we cannot use it?
-- Impact: ??
+- Summary: Strong copyleft license.
+- Impact: Cannot be combined with Apache2 licensed code[0], probably we cannot use it.
 
-## LGPL
-- Source: https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+### LGPL 3
+- Source: https://www.gnu.org/licenses/lgpl-3.0.html
 - Summary: ??
 - Impact: ??
 
-## GPL 3
+### GPL 3
 - Source: https://www.gnu.org/licenses/quick-guide-gplv3.html
 - Summary: Lists Apache-2 as compatible, I'm not sure about MIT
 - Impact: ??
 
+## Caveats
+
+- FSF advises to release software under “(L)GPL version 3 or any later version.”. This prevents issues like a software released as GPLv2-only that can't be licensed under GPLv3 as well, without restricting user rights or renouncing to new safeguards.[1][2]
+
+## References
+
+[0] [Apache License v2.0 and GPL Compatibility - Apache Foundation](https://www.apache.org/licenses/GPL-compatibility.html)
+[1] [Why Upgrade to GPLv3 - GNU.org](https://www.gnu.org/licenses/rms-why-gplv3.html)
+[2] [GPL FAQs (Why should programs say “Version 3 of the GPL or any later version”?) - GNU.org](https://www.gnu.org/licenses/gpl-faq.html#VersionThreeOrLater)
+[3] [How to Use GNU Licenses for Your Own Software - GNU.org](https://www.gnu.org/licenses/gpl-howto.html)
+[4] [Why Affero GPL - GNU.org](https://www.gnu.org/licenses/why-affero-gpl.html)
+[5] [A Legal Issues Primer for Open Source and Free Software Projects - Software Freedom Law Center](https://softwarefreedom.org/resources/2008/foss-primer.html)
+[6] [Maintaining Permissive-Licensed Files in a GPL-Licensed Project: Guidelines for Developers - Software Freedom Law Center](https://softwarefreedom.org/resources/2007/gpl-non-gpl-collaboration.html)
+[7] [Licenses - Choose a License](https://choosealicense.com/licenses/)
+[8] [GPLv3 - tl;dr Legal](https://www.tldrlegal.com/license/gnu-general-public-license-v3-gpl-3)
+[9] [LGPLv3 - tl;dr Legal](https://www.tldrlegal.com/license/gnu-lesser-general-public-license-v3-lgpl-3)
+[10] [Open Source Software Licenses 101: GPL v3 - Fossa](https://fossa.com/blog/open-source-software-licenses-101-gpl-v3/)
+[11] [Open Source Software Licenses 101: The LGPL License - Fossa](https://fossa.com/blog/open-source-software-licenses-101-lgpl-license/)
+[12] [Why you shouldn't use the Lesser GPL for your next library - GNU.org](https://www.gnu.org/licenses/why-not-lgpl.html)
