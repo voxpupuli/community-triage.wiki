@@ -41,22 +41,24 @@ There is great content and conversation on [community-triage#92](https://github.
 
 Licenses actually in use (by both Perforce and Voxpupuli) vs proposed licenses (license-only/license+later-versions)
 
+Compatible: it means result is released under the proposed license. In this sense, GPLv3 is not "compatible" with LGPLv3 as combination would result in GPLv3
+
 | Current/New      | AGPL3/AGPL3+  | GPL2/GPL2+    | GPL3/GPL3+    | LGPL3/LGPLG3+ |
 | ---------------  | ------------- | ------------- | ------------- | ------------- |
-| AGPL-3.0 (only)  | ➖/🚫         | 🚫/🚫 [13]    | ⚠️/⚠️ [13]    | ❔/❔         |
-| Apache-2.0       | ❔/❔         | 🚫/🚫 [0]     | ✅/✅ [0]     | ❔/❔         |
+| AGPL-3.0 (only)  | ➖/🚫         | 🚫/🚫 [13]    | ⚠️/⚠️ [13]    | 🚫/🚫 [15]    |
+| Apache-2.0       | ✅/✅ [15]    | 🚫/🚫 [0]     | ✅/✅ [0]     | ✅/✅ [15]    |
 | BSD-3-Clause     | ❔/❔         | ✅/✅ [14]    | ✅/✅ [13]    | ❔/❔         |
-| GPL-2.0 (only)   | ❔/❔         | ➖/🚫 [1]     | 🚫/🚫 [1]     | ❔/❔         |
-| GPL-2.0+         | ❔/❔         | ➖/➖         | ✅/✅ [1]     | ❔/❔         |
-| GPL-3.0 (only)   | ❔/❔         | 🚫/🚫 [1]     | ➖/🚫         | ❔/❔         |
-| GPL-3.0+         | ❔/❔         | 🚫/🚫 [1]     | ➖/➖         | ❔/❔         |
-| MIT (alias Expat)| ❔/❔         | ✅/✅ [14]    | ✅/✅ [13]    | ❔/❔         |
-| MPL 2.0          | ❔/❔         | 🚫/🚫 [14]    | ⚠️/⚠️ [13]    | ❔/❔         |
+| GPL-2.0 (only)   | 🚫/🚫         | ➖/🚫 [1]     | 🚫/🚫 [1]     | 🚫/🚫         |
+| GPL-2.0+         | 🚫/🚫 [15]    | ➖/➖         | ✅/✅ [1]     | 🚫/🚫         |
+| GPL-3.0 (only)   | ⚠️/⚠️         | 🚫/🚫 [1]     | ➖/🚫         | 🚫/🚫         |
+| GPL-3.0+         | ⚠️/⚠️         | 🚫/🚫 [1]     | ➖/➖         | 🚫/🚫         |
+| MIT (alias Expat)| ✅/✅ [15]    | ✅/✅ [14]    | ✅/✅ [13]    | ✅/✅ [15]    |
+| MPL 2.0          | ⚠️/⚠️ [15]    | 🚫/🚫 [14]    | ⚠️/⚠️ [13]    | ⚠️/⚠️ [15]    |
 
 Warnings:
 
-- AGPL-3.0 (only) to GPL3/GPL3+ - _(...) you are allowed to combine separate modules or source files released under both of those licenses in a single project, which will provide many programmers with all the permission they need to make the programs they want. See section 13 of both licenses for details._ [13]
-- MPL to GPL3/GPL3+ - _(...) the files that were originally under the MPL will be dual licensed under the MPL and the GNU license(s)_ [13]
+- AGPL-3.0 (only) to GPL3/GPL3+ and opposite (?) - _(...) you are allowed to combine separate modules or source files released under both of those licenses in a single project, which will provide many programmers with all the permission they need to make the programs they want. See section 13 of both licenses for details._ [13]
+- MPL to GPL licenses - _(...) the files that were originally under the MPL will be dual licensed under the MPL and the GNU license(s)_ [13][15]
 
 ## Caveats
 
@@ -79,3 +81,5 @@ Warnings:
 - [12] [Why you shouldn't use the Lesser GPL for your next library - GNU.org](https://www.gnu.org/licenses/why-not-lgpl.html)
 - [13] [Various Licenses and Comments about Them - GNU.org](https://www.gnu.org/licenses/license-list.html)
 - [14] [Various Licenses and Comments about Them (Archived 2006, before GPLv3)](https://web.archive.org/web/20061130161210/https://www.gnu.org/licenses/license-list.html)
+- [15] Not a legal advice - asked [FSF free software licensing email](https://www.fsf.org/licensing) (licensing@fsf.org), PMC in CC
+- [16] [Frequently Asked Questions about the GNU Licenses/How are the various GNU licenses compatible with each other?](https://www.gnu.org/licenses/gpl-faq.html#AllCompatibility)
