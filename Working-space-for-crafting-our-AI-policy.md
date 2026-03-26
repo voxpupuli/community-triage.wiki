@@ -10,7 +10,7 @@ Last update: 1st April, 2026
 
 This document tries to summarize the AI Usage Policy within Vox Pupuli and the OpenVox Project, and some of the rationale behind it.
 AI is a tool which, if used correctly, can benefit users and developers significantly.
-However, just like any other tool it may be misused and may land us on https://aidarwinawards.org/.
+However, just like any other tool it may be misused and may land us on [AI Darwin Awards](https://aidarwinawards.org/).
 
 The current policy is as follows:
 
