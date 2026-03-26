@@ -21,6 +21,7 @@ The use of AI tools for code contributions is allowed under strict guidelines.
   - You **MUST** understand every part of your submission and be able to participate meaningfully in discussions during the review process.
   - If the first human readers of your code are Vox Pupuli reviewers, then you **WILL BE** permanently prohibited from contributing to Vox Pupuli projects.
   - An AI **MUST NOT** add `Signed-off-by` tags as ***only humans can legally certify the Developer Certificate of Origin (DCO)***.
+  - The two previous points imply that usage of fully autonomous AI agents (eg. capable of finding issues/writing code/opening and discussing PRs/etc. without human intervention) is not allowed. There **MUST** be (at least) a human involved.
 
 - **Transparency**: You **MUST** disclose the use of AI tools when ***any significant part*** of the contribution is created by AI, whether or not you have since modified it.
   - For example, routine use of assistive tools for correcting grammar and spelling does not need to be disclosed, but "Rewrite with Copilot" does.
