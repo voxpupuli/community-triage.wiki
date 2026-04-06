@@ -3,6 +3,9 @@ It is time for an AI policy. AI is coming for us whether we are ready or not, so
 | 🔔 This page is intended to be freely edited to iteratively refine the policy, and your help and insights are requested. Please give credit where due. If you copy language from another project's policy then note it as such.  |
 |---|
 
+
+Proposed as https://github.com/OpenVoxProject/.github/pull/14
+
 ---
 Vox Pupuli and OpenVox AI Usage Policy
 
