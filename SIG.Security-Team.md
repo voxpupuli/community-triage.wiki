@@ -31,7 +31,7 @@ See https://github.com/orgs/voxpupuli/teams/security
 
 # Communication channels for CVEs
 
-For our own projects, we follow the responsible disclosure process. Besides the [distros@](mailto:) (https://oss-security.openwall.org/wiki/mailing-lists/distros) mailinglist, we inform in advance:
+For our own projects, we follow the responsible disclosure process. Besides the [distros@](mailto:[distros@vs.openwall.org) (https://oss-security.openwall.org/wiki/mailing-lists/distros) mailinglist, we inform in advance:
 
 * [security@orcharhino.com](mailto:security@orcharhino.com) - Downstream Foreman product from [Atix](https://atix.de/)
 * RedHat Foreman team (email address needs to be clarified)
