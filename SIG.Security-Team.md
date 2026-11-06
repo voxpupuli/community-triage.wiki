@@ -28,3 +28,10 @@ See https://github.com/orgs/voxpupuli/teams/security
 * [Public security policy and reporting page](https://voxpupuli.org/security/)
 * [gopass-security secret store](https://github.com/voxpupuli/gopass-security)
     - this store has the security@voxpupuli.org GPG key. All members of the alias will need this key to read encrypted emails.
+
+# Communication channels for CVEs
+
+For our own projects, we follow the responsible disclosure process. Besides the [distros@](mailto:) (https://oss-security.openwall.org/wiki/mailing-lists/distros) mailinglist, we inform in advance:
+
+* [security@orcharhino.com](mailto:security@orcharhino.com) - Downstream Foreman product from [Atix](https://atix.de/)
+* RedHat Foreman team (email address needs to be clarified)
